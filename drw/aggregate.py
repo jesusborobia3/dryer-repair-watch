@@ -117,9 +117,7 @@ def _stats(recs, linkcheck=None):
                                                    for r in recs), n)
         out["broken_any_pct"] = _pct(sum(any(_broken(linkcheck, r["links"][k]) for k in LINK_KEYS) for r in recs), n)
         out["prices_checked_pct"] = _pct(sum(bool(c.get("content")) for c in pr), n)
-        out["prices_shown_pct"] = _pct(sum(c.get("content") == "prices" and (
-            _is_specific(r, "prices") or _price_site(c.get("final_url")) or _price_site(r["links"]["prices"].get("url")))
-            for r, c in zip(recs, pr)), n)
+        out["prices_shown_pct"] = _pct(sum(shows_prices(r, c) for r, c in zip(recs, pr)), n)
         out["prices_content"] = dict(Counter(c.get("content") or c.get("state") or "not_checked" for c in pr))
     return out
 
@@ -142,3 +140,35 @@ def totals(records, linkcheck=None):
     out = _stats(records, linkcheck)
     out["brands"] = len({r["brand_key"] for r in records})
     return out
+
+
+def shows_prices(rec, c):
+    """El enlace de precios abre, enseña importes y es concreto o de un sitio de precios."""
+    ln = rec["links"]["prices"]
+    return c.get("content") == "prices" and (
+        _is_specific(rec, "prices") or _price_site(c.get("final_url")) or _price_site(ln.get("url")))
+
+
+def price_verdict(rec, linkcheck, landings=None):
+    """Veredicto del enlace de precios de un modelo, para la ficha de marca.
+
+    Devuelve uno de: missing, broken, generic_landing, shows_prices, login,
+    pdf_unreadable, no_prices, blocked, unchecked.
+    """
+    ln = rec["links"]["prices"]
+    if ln["kind"] not in URLISH or not ln.get("url"):
+        return "missing"
+    c = _check(linkcheck, ln)
+    if not c:
+        return "unchecked"
+    if _broken(linkcheck, ln):
+        return "broken"
+    if c.get("state") != "ok":
+        return "blocked" if c.get("state") == "blocked" else "unchecked"
+    if shows_prices(rec, c):
+        return "shows_prices"
+    if landings is None:
+        landings = landing_counts(linkcheck)
+    if ln.get("depth") in GENERIC or lands_generic(linkcheck, ln, landings):
+        return "generic_landing"
+    return c.get("content") or "unchecked"

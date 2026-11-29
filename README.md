@@ -41,6 +41,8 @@ Contact details in EPREL records are never stored: only the fields the ranking u
 
 ```sh
 python3 -m drw.fetch          # writes data/snapshot.json (about 2 minutes)
+python3 -m drw.checklinks     # follows every distinct URL, resumable cache in data/linkcheck.json (slow)
+python3 -m drw.build          # static site in site/ (ranking, one page per brand, method, data/brands.json)
 python3 -m unittest           # tests, no network
 ```
 
