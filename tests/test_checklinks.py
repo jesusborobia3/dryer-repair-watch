@@ -159,3 +159,21 @@ class HostGiveUpTest(unittest.TestCase):
         self.assertFalse(any(k.startswith("https://a/") and k != "https://a/0" for k in cache["checked"]))
         self.assertIn("https://b/1", cache["checked"])
         self.assertEqual(cache["skipped_hosts"], ["a"])
+
+
+def test_trace_stops_before_known_silent_host():
+    from drw.checklinks import trace_redirects
+    asked = []
+    hops = {"https://a.eu/1": "https://shop.x.com/p/1",
+            "https://shop.x.com/p/1": "https://www.x.com/shop/"}
+
+    def hop(u):
+        asked.append(u)
+        if u in hops:
+            return 302, hops[u]
+        raise TimeoutError("silent")
+
+    chain = trace_redirects("https://a.eu/1", hop=hop,
+                            stop=lambda u: u.startswith("https://www.x.com"))
+    assert chain == ["https://shop.x.com/p/1", "https://www.x.com/shop/"]
+    assert "https://www.x.com/shop/" not in asked

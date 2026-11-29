@@ -165,11 +165,14 @@ def _location(url, timeout=15):
         return ex.code, urllib.parse.urljoin(url, loc) if loc else None
 
 
-def trace_redirects(url, max_hops=5, hop=_location):
+def trace_redirects(url, max_hops=5, hop=_location, stop=None):
     """Sigue las redirecciones a mano. Devuelve la lista de URL hasta la última que contestó
-    con una redirección; si la primera no redirige o no contesta, lista vacía."""
+    con una redirección; si la primera no redirige o no contesta, lista vacía.
+    stop(url) -> True corta antes de pedir esa URL (p. ej. un destino que ya se sabe mudo)."""
     chain, cur = [], url
     for _ in range(max_hops):
+        if chain and stop and stop(cur):
+            break
         try:
             code, loc = hop(cur)
         except Exception:
@@ -196,7 +199,11 @@ def check_url(url, want_content=False, opener=_request, tracer=None, silent=None
     no se espera al tiempo de espera de la petición completa."""
     tracer = tracer or (trace_redirects if opener is _request else None)
     if silent and tracer and any(n >= SILENT_GIVEUP for n in silent.values()):
-        chain = tracer(url)
+        known = lambda u: silent.get(_host(u), 0) >= SILENT_GIVEUP
+        try:
+            chain = tracer(url, stop=known)
+        except TypeError:  # tracers de test sin stop
+            chain = tracer(url)
         if chain and silent.get(_host(chain[-1]), 0) >= SILENT_GIVEUP:
             return {"state": "blocked", "code": None, "final_url": None, "content": None,
                     "redirected_to": chain[-1],
