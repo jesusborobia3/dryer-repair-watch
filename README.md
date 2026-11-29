@@ -1,0 +1,51 @@
+# dryer-repair-watch
+
+Open ranking, brand by brand, of what tumble dryers declare in the EU product database
+[EPREL](https://eprel.ec.europa.eu/) under Regulation (EU) 2023/2534.
+
+Every dryer sold in the EU since July 2025 has to link to three things in its EPREL record:
+indicative pre-tax prices of spare parts, repair instructions and spare-part availability.
+From 1 January 2027 the energy label also carries a repairability class (A–E).
+This project downloads every published dryer record and measures what those links actually point to.
+
+**It describes what manufacturers declared. It does not say that anyone breaks the law.**
+The link classification is a URL heuristic and can be wrong; see "Method".
+
+## First snapshot (29 Nov 2026)
+
+- 6,269 dryer models from 278 brands.
+- 59 % of price links point to a specific page or PDF; 39 % point to a site root, a contact page or a login.
+- 62 % use the same URL for prices, repair instructions and parts.
+- Only 19 % have a price link that belongs to that model alone (AEG and Electrolux do it for every model).
+- 34 % declare a repairability class, and 2,079 of those 2,132 are class A.
+
+## Method
+
+For each link field the value is first classified as `empty`, `placeholder` (`/`, `N/A`…),
+`manual`, `other` (text that is not a link), `marketplace` or `url`. URLs then get a depth:
+
+| depth | meaning |
+|---|---|
+| `homepage` | domain root or language root (`/`, `/es`, `/en-gb/`, `/index.html`) |
+| `contact` | contact, customer service or login page |
+| `pdf` | a PDF document |
+| `page` | any other page |
+
+Per brand: `prices_specific_pct` (price link is a `page` or `pdf`), `own_prices_pct`
+(that link is used by no other model of the brand), `same_url_pct`, `generic_prices_pct`
+and the declared repairability classes. Brands with fewer than 5 models are listed apart.
+
+Contact details in EPREL records are never stored: only the fields the ranking uses.
+
+## Run it
+
+```sh
+python3 -m drw.fetch          # writes data/snapshot.json (about 2 minutes)
+python3 -m unittest           # tests, no network
+```
+
+Python 3.10+, standard library only.
+
+## Licence
+
+Code: MIT. Data: EPREL, © European Union, reused under the Commission's reuse policy.

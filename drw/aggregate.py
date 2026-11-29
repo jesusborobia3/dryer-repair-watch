@@ -1,0 +1,78 @@
+"""Agregado por marca a partir de data/snapshot.json.
+
+Métricas (solo lo declarado en EPREL, sin visitar los enlaces):
+- models: modelos (última versión de cada uno);
+- url_pct[campo]: % con una URL en ese campo;
+- specific_pct[campo]: % cuya URL lleva a una página concreta o a un PDF
+  (ni portada ni contacto/login);
+- prices_specific_pct: lo mismo para el enlace de precios, la métrica que ordena;
+- own_prices_pct: % cuyo enlace de precios es concreto y propio del modelo (ningún otro
+  modelo de la marca usa la misma URL);
+- same_url_pct: % con la misma URL en los tres campos;
+- generic_prices_pct: % cuyo enlace de precios es una portada o contacto/login;
+- class_declared_pct y classes: clase de reparabilidad declarada (A-E).
+
+Orden: prices_specific_pct (desc), own_prices_pct (desc), same_url_pct (asc), models (desc).
+"""
+from collections import Counter, defaultdict
+
+LINK_KEYS = ("prices", "repair", "parts")
+URLISH = ("url", "marketplace")
+SPECIFIC = ("page", "pdf")
+GENERIC = ("homepage", "contact")
+MIN_MODELS_RANKED = 5
+
+
+def _pct(n, total):
+    return round(100.0 * n / total, 1) if total else 0.0
+
+
+def _display_name(names):
+    c = Counter(n for n in names if n)
+    if not c:
+        return "Unknown"
+    top = max(c.values())
+    return sorted(n for n, k in c.items() if k == top)[0]
+
+
+def _is_specific(rec, key):
+    ln = rec["links"][key]
+    return ln["kind"] in URLISH and ln.get("depth") in SPECIFIC
+
+
+def _stats(recs):
+    n = len(recs)
+    classes = Counter(r.get("repairability_class") for r in recs if r.get("repairability_class"))
+    return {
+        "models": n,
+        "url_pct": {k: _pct(sum(r["links"][k]["kind"] in URLISH for r in recs), n) for k in LINK_KEYS},
+        "specific_pct": {k: _pct(sum(_is_specific(r, k) for r in recs), n) for k in LINK_KEYS},
+        "prices_specific_pct": _pct(sum(_is_specific(r, "prices") for r in recs), n),
+        "generic_prices_pct": _pct(sum(r["links"]["prices"].get("depth") in GENERIC for r in recs), n),
+        "own_prices_pct": _pct(sum(r.get("prices_shared_by") == 1 and _is_specific(r, "prices") for r in recs), n),
+        "same_url_pct": _pct(sum(bool(r.get("same_url")) for r in recs), n),
+        "depths": {k: dict(Counter(r["links"][k].get("depth") or r["links"][k]["kind"] for r in recs))
+                   for k in LINK_KEYS},
+        "class_declared_pct": _pct(sum(classes.values()), n),
+        "classes": dict(sorted(classes.items())),
+    }
+
+
+def aggregate(records):
+    groups = defaultdict(list)
+    for r in records:
+        groups[r["brand_key"]].append(r)
+    brands = []
+    for key, recs in groups.items():
+        b = {"brand_key": key, "brand": _display_name(r["brand"] for r in recs)}
+        b.update(_stats(recs))
+        b["ranked"] = b["models"] >= MIN_MODELS_RANKED
+        brands.append(b)
+    brands.sort(key=lambda b: (-b["prices_specific_pct"], -b["own_prices_pct"], b["same_url_pct"], -b["models"], b["brand_key"]))
+    return brands
+
+
+def totals(records):
+    out = _stats(records)
+    out["brands"] = len({r["brand_key"] for r in records})
+    return out
