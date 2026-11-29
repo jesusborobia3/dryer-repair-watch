@@ -51,6 +51,40 @@ class CheckUrlBlocked(unittest.TestCase):
         self.assertNotIn("redirected_to", r)
 
 
+class SilentDestination(unittest.TestCase):
+    def test_known_silent_destination_skips_full_request(self):
+        calls = []
+
+        def opener(url, method, max_read):
+            calls.append(url)
+            raise urllib.error.URLError(TimeoutError("timed out"))
+
+        tracer = lambda u: ["https://shop.test/"]
+        silent = {}
+        for i in range(cl.SILENT_GIVEUP):
+            r = cl.check_url(f"https://a.test/{i}", True, opener, tracer=tracer, silent=silent)
+            self.assertEqual(r["state"], "blocked")
+        n = len(calls)
+        r = cl.check_url("https://a.test/99", True, opener, tracer=tracer, silent=silent)
+        self.assertEqual(len(calls), n)
+        self.assertEqual(r["state"], "blocked")
+        self.assertEqual(r["redirected_to"], "https://shop.test/")
+        self.assertIn("known silent", r["error"])
+
+    def test_other_destination_still_requested(self):
+        calls = []
+
+        def opener(url, method, max_read):
+            calls.append(url)
+            return 200, url, b"", "text/html"
+
+        silent = {"shop.test": cl.SILENT_GIVEUP}
+        r = cl.check_url("https://b.test/1", False, opener,
+                         tracer=lambda u: ["https://other.test/"], silent=silent)
+        self.assertEqual(r["state"], "ok")
+        self.assertEqual(calls, ["https://b.test/1"])
+
+
 class BlockedVerdict(unittest.TestCase):
     def setUp(self):
         self.recs = {r["model"]: r for r in normalize([hit(i) for i in range(1, 8)])}

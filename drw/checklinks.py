@@ -181,19 +181,35 @@ def trace_redirects(url, max_hops=5, hop=_location):
     return chain
 
 
-def check_url(url, want_content=False, opener=_request, tracer=None):
+SILENT_GIVEUP = 3  # destinos que no contestan: tras estos fallos solo se sigue la redirección
+
+
+def check_url(url, want_content=False, opener=_request, tracer=None, silent=None):
     """Devuelve {"state", "code", "final_url", "error", "content"}.
 
     Si la petición no recibe respuesta pero la URL declarada sí redirige (el último salto
     es el que calla, p. ej. un CDN que bloquea robots), se guarda como «blocked» con
-    redirected_to: el enlace no está roto, solo no se puede leer el destino."""
+    redirected_to: el enlace no está roto, solo no se puede leer el destino.
+
+    silent es un dict {host de destino: fallos} compartido entre llamadas. Cuando un
+    destino ya ha callado SILENT_GIVEUP veces, se sigue solo la redirección (rápida) y
+    no se espera al tiempo de espera de la petición completa."""
+    tracer = tracer or (trace_redirects if opener is _request else None)
+    if silent and tracer and any(n >= SILENT_GIVEUP for n in silent.values()):
+        chain = tracer(url)
+        if chain and silent.get(_host(chain[-1]), 0) >= SILENT_GIVEUP:
+            return {"state": "blocked", "code": None, "final_url": None, "content": None,
+                    "redirected_to": chain[-1],
+                    "error": f"final hop known silent ({_host(chain[-1])}), not requested"}
     res = _check_url(url, want_content, opener)
     if res["state"] == "unreachable":
-        tracer = tracer or (trace_redirects if opener is _request else None)
         chain = tracer(url) if tracer else []
         if chain:
             res.update(state="blocked", redirected_to=chain[-1],
                        error=f"final hop gave no answer: {res['error']}")
+            if silent is not None:
+                h = _host(chain[-1])
+                silent[h] = silent.get(h, 0) + 1
     return res
 
 
@@ -272,10 +288,13 @@ def is_due(prev, now, max_age_days, want_content=False):
     return age > max_age_days * 86400
 
 
-def run(urls, cache, price_urls=(), max_age_days=7, now=None, checker=check_url,
+def run(urls, cache, price_urls=(), max_age_days=7, now=None, checker=None,
         sleep=time.sleep, log=None, limit=None, save=None):
     """Comprueba las URL pendientes. Modifica cache y devuelve cuántas miró."""
     now = now or time.time()
+    if checker is None:
+        silent = {}
+        checker = lambda u, want: check_url(u, want, silent=silent)
     price_urls = set(price_urls)
     todo = [u for u in urls if is_due(cache["checked"].get(u), now, max_age_days, u in price_urls)]
     todo = interleave_hosts(todo)
