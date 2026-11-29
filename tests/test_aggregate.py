@@ -37,3 +37,21 @@ class Aggregate(unittest.TestCase):
         self.assertEqual(t["models"], 11)
         self.assertEqual(t["brands"], 3)
         self.assertEqual(t["classes"], {"A": 5, "B": 1})
+
+
+class WithLinkcheck(unittest.TestCase):
+    def test_prices_shown_and_broken(self):
+        hits = [hit(1), hit(2)]
+        recs = normalize(hits)
+        p1, p2 = recs[0]["links"]["prices"]["url"], recs[1]["links"]["prices"]["url"]
+        lc = {p1: {"state": "ok", "content": "prices"},
+              p2: {"state": "not_found", "fail_streak": 2}}
+        t = totals(recs, lc)
+        self.assertEqual(t["prices_shown_pct"], 50.0)
+        self.assertEqual(t["prices_checked_pct"], 50.0)
+        self.assertEqual(t["broken_any_pct"], 50.0)
+        self.assertEqual(t["prices_content"], {"prices": 1, "not_found": 1})
+        # Un solo fallo no cuenta como roto.
+        lc[p2]["fail_streak"] = 1
+        self.assertEqual(totals(recs, lc)["broken_any_pct"], 0.0)
+        self.assertNotIn("prices_shown_pct", totals(recs))

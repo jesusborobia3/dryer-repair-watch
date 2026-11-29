@@ -12,6 +12,11 @@ Métricas (solo lo declarado en EPREL, sin visitar los enlaces):
 - generic_prices_pct: % cuyo enlace de precios es una portada o contacto/login;
 - class_declared_pct y classes: clase de reparabilidad declarada (A-E).
 
+Con la caché del comprobador (data/linkcheck.json), además:
+- broken_any_pct: % con algún enlace roto confirmado (dos pasadas);
+- prices_shown_pct: % cuyo enlace de precios es concreto, abre y enseña importes en euros;
+- prices_checked_pct: % cuyo enlace de precios se pudo mirar (abrió y se leyó).
+
 Orden: prices_specific_pct (desc), own_prices_pct (desc), same_url_pct (asc), models (desc).
 """
 from collections import Counter, defaultdict
@@ -40,10 +45,22 @@ def _is_specific(rec, key):
     return ln["kind"] in URLISH and ln.get("depth") in SPECIFIC
 
 
-def _stats(recs):
+BROKEN = ("not_found", "http_error", "unreachable")
+
+
+def _check(linkcheck, ln):
+    return (linkcheck or {}).get(ln.get("url") or "", {}) if ln.get("url") else {}
+
+
+def _broken(linkcheck, ln):
+    c = _check(linkcheck, ln)
+    return c.get("state") in BROKEN and c.get("fail_streak", 1) >= 2
+
+
+def _stats(recs, linkcheck=None):
     n = len(recs)
     classes = Counter(r.get("repairability_class") for r in recs if r.get("repairability_class"))
-    return {
+    out = {
         "models": n,
         "url_pct": {k: _pct(sum(r["links"][k]["kind"] in URLISH for r in recs), n) for k in LINK_KEYS},
         "specific_pct": {k: _pct(sum(_is_specific(r, k) for r in recs), n) for k in LINK_KEYS},
@@ -56,23 +73,31 @@ def _stats(recs):
         "class_declared_pct": _pct(sum(classes.values()), n),
         "classes": dict(sorted(classes.items())),
     }
+    if linkcheck is not None:
+        pr = [_check(linkcheck, r["links"]["prices"]) for r in recs]
+        out["broken_any_pct"] = _pct(sum(any(_broken(linkcheck, r["links"][k]) for k in LINK_KEYS) for r in recs), n)
+        out["prices_checked_pct"] = _pct(sum(bool(c.get("content")) for c in pr), n)
+        out["prices_shown_pct"] = _pct(sum(_is_specific(r, "prices") and c.get("content") == "prices"
+                                           for r, c in zip(recs, pr)), n)
+        out["prices_content"] = dict(Counter(c.get("content") or c.get("state") or "not_checked" for c in pr))
+    return out
 
 
-def aggregate(records):
+def aggregate(records, linkcheck=None):
     groups = defaultdict(list)
     for r in records:
         groups[r["brand_key"]].append(r)
     brands = []
     for key, recs in groups.items():
         b = {"brand_key": key, "brand": _display_name(r["brand"] for r in recs)}
-        b.update(_stats(recs))
+        b.update(_stats(recs, linkcheck))
         b["ranked"] = b["models"] >= MIN_MODELS_RANKED
         brands.append(b)
-    brands.sort(key=lambda b: (-b["prices_specific_pct"], -b["own_prices_pct"], b["same_url_pct"], -b["models"], b["brand_key"]))
+    brands.sort(key=lambda b: (-b.get("prices_shown_pct", 0), -b["prices_specific_pct"], -b["own_prices_pct"], b["same_url_pct"], -b["models"], b["brand_key"]))
     return brands
 
 
-def totals(records):
-    out = _stats(records)
+def totals(records, linkcheck=None):
+    out = _stats(records, linkcheck)
     out["brands"] = len({r["brand_key"] for r in records})
     return out
