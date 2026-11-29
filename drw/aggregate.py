@@ -64,10 +64,20 @@ def landing_counts(linkcheck):
     """Cuántas URL declaradas distintas acaban en cada URL final."""
     c = Counter()
     for url, v in (linkcheck or {}).items():
-        fin = v.get("final_url")
-        if fin and v.get("state") == "ok":
+        fin = _landing(v)
+        if fin:
             c[_strip(fin)] += 1
     return c
+
+
+def _landing(c):
+    """URL donde acaba un enlace: la final si abrió, o la última redirección vista si el
+    destino no contestó (state blocked con redirected_to)."""
+    if c.get("state") == "ok":
+        return c.get("final_url")
+    if c.get("state") == "blocked":
+        return c.get("redirected_to")
+    return None
 
 
 def _strip(url):
@@ -77,8 +87,8 @@ def _strip(url):
 def lands_generic(linkcheck, ln, landings):
     from .normalize import link_depth
     c = _check(linkcheck, ln)
-    fin = c.get("final_url")
-    if c.get("state") != "ok" or not fin:
+    fin = _landing(c)
+    if not fin:
         return False
     if link_depth(fin) in GENERIC:
         return True
@@ -163,12 +173,12 @@ def price_verdict(rec, linkcheck, landings=None):
         return "unchecked"
     if _broken(linkcheck, ln):
         return "broken"
-    if c.get("state") != "ok":
-        return "blocked" if c.get("state") == "blocked" else "unchecked"
-    if shows_prices(rec, c):
-        return "shows_prices"
     if landings is None:
         landings = landing_counts(linkcheck)
+    if c.get("state") == "ok" and shows_prices(rec, c):
+        return "shows_prices"
     if ln.get("depth") in GENERIC or lands_generic(linkcheck, ln, landings):
         return "generic_landing"
+    if c.get("state") != "ok":
+        return "blocked" if c.get("state") == "blocked" else "unchecked"
     return c.get("content") or "unchecked"

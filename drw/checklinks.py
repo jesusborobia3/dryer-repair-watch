@@ -38,6 +38,7 @@ import ssl
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import zlib
 
@@ -148,7 +149,55 @@ def _do_request(url, method, max_read):
         return resp.status, resp.geturl(), body, resp.headers.get("Content-Type", "")
 
 
-def check_url(url, want_content=False, opener=_request):
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **kw):
+        return None
+
+
+def _location(url, timeout=15):
+    """Una petición GET sin seguir redirecciones: devuelve (código, Location)."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.build_opener(_NoRedirect).open(req, timeout=timeout) as resp:
+            return resp.status, None
+    except urllib.error.HTTPError as ex:
+        loc = ex.headers.get("Location") if ex.headers else None
+        return ex.code, urllib.parse.urljoin(url, loc) if loc else None
+
+
+def trace_redirects(url, max_hops=5, hop=_location):
+    """Sigue las redirecciones a mano. Devuelve la lista de URL hasta la última que contestó
+    con una redirección; si la primera no redirige o no contesta, lista vacía."""
+    chain, cur = [], url
+    for _ in range(max_hops):
+        try:
+            code, loc = hop(cur)
+        except Exception:
+            break
+        if not (300 <= code < 400 and loc) or loc in chain or loc == url:
+            break
+        chain.append(loc)
+        cur = loc
+    return chain
+
+
+def check_url(url, want_content=False, opener=_request, tracer=None):
+    """Devuelve {"state", "code", "final_url", "error", "content"}.
+
+    Si la petición no recibe respuesta pero la URL declarada sí redirige (el último salto
+    es el que calla, p. ej. un CDN que bloquea robots), se guarda como «blocked» con
+    redirected_to: el enlace no está roto, solo no se puede leer el destino."""
+    res = _check_url(url, want_content, opener)
+    if res["state"] == "unreachable":
+        tracer = tracer or (trace_redirects if opener is _request else None)
+        chain = tracer(url) if tracer else []
+        if chain:
+            res.update(state="blocked", redirected_to=chain[-1],
+                       error=f"final hop gave no answer: {res['error']}")
+    return res
+
+
+def _check_url(url, want_content=False, opener=_request):
     """Devuelve {"state", "code", "final_url", "error", "content"}."""
     last = None
     methods = ("GET",) if want_content else ("HEAD", "GET")
