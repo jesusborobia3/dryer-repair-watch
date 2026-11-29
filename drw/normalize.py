@@ -46,7 +46,7 @@ URL_RE = re.compile(r"^(https?://)?([a-z0-9-]+\.)+[a-z]{2,}(:\d+)?(/\S*)?$", re.
 _LOCALE_SEG = r"[a-z]{2}([-_][a-z]{2})?"
 HOME_PATH = re.compile(rf"^(/{_LOCALE_SEG}){{0,2}}(/index\.(html?|php|aspx?))?/?$", re.I)
 CONTACT_WORDS = re.compile(
-    r"contact|kontakt|contatt|kapcsolat|kundendienst|kundenservice|customer-?(service|care)"
+    r"contact|kontakt|contatt|kapcsolat|kundendienst|kundenservice|customer-?(service|care|support)"
     r"|servicio-?al-?cliente|service-?client|login|log-?in|sign-?in|anmelden|my-?account|register",
     re.I,
 )

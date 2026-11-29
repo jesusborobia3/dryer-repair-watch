@@ -55,3 +55,33 @@ class WithLinkcheck(unittest.TestCase):
         lc[p2]["fail_streak"] = 1
         self.assertEqual(totals(recs, lc)["broken_any_pct"], 0.0)
         self.assertNotIn("prices_shown_pct", totals(recs))
+
+
+class Landing(unittest.TestCase):
+    def test_many_model_links_to_one_selector(self):
+        recs = normalize([hit(i) for i in range(1, 7)])
+        lc = {r["links"]["prices"]["url"]: {"state": "ok", "content": "no_prices",
+                                             "final_url": "https://acme.com/shop/"} for r in recs}
+        self.assertEqual(totals(recs, lc)["prices_lands_generic_pct"], 100.0)
+        # Si cada uno acaba en su página, no.
+        for u, v in lc.items():
+            v["final_url"] = u
+        self.assertEqual(totals(recs, lc)["prices_lands_generic_pct"], 0.0)
+        # Redirigir a la portada cuenta aunque sea una sola.
+        first = recs[0]["links"]["prices"]["url"]
+        lc[first]["final_url"] = "https://acme.com/en/"
+        self.assertAlmostEqual(totals(recs, lc)["prices_lands_generic_pct"], 16.7)
+
+
+class PriceSite(unittest.TestCase):
+    def test_shop_homepage_does_not_count_but_price_site_does(self):
+        recs = normalize([hit(1, webLinkPretaxPrices="https://shop.acme.eu/"),
+                          hit(2, webLinkPretaxPrices="https://prices-acme.example-services.eu/")])
+        lc = {"https://shop.acme.eu/": {"state": "ok", "content": "prices", "final_url": "https://shop.acme.eu/"},
+              "https://prices-acme.example-services.eu/": {"state": "ok", "content": "prices",
+                                                           "final_url": "https://prices-acme.example-services.eu/"}}
+        self.assertEqual(totals(recs, lc)["prices_shown_pct"], 50.0)
+
+    def test_customer_support_is_contact(self):
+        from drw.normalize import link_depth
+        self.assertEqual(link_depth("https://www.beko.co.uk/support/customer-support"), "contact")

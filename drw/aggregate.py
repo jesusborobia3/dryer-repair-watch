@@ -14,7 +14,12 @@ Métricas (solo lo declarado en EPREL, sin visitar los enlaces):
 
 Con la caché del comprobador (data/linkcheck.json), además:
 - broken_any_pct: % con algún enlace roto confirmado (dos pasadas);
-- prices_shown_pct: % cuyo enlace de precios es concreto, abre y enseña importes en euros;
+- prices_shown_pct: % cuyo enlace de precios abre y enseña importes en euros, siempre
+  que sea concreto o lleve a un sitio dedicado a precios o recambios (PRICE_SITE): la
+  portada de una tienda con precios de electrodomésticos no cuenta;
+- prices_lands_generic_pct: % cuyo enlace de precios, tras las redirecciones, acaba en
+  una portada o contacto, o en la misma página a la que llevan LANDING_SHARED o más
+  URL declaradas distintas (p. ej. un selector de país);
 - prices_checked_pct: % cuyo enlace de precios se pudo mirar (abrió y se leyó).
 
 Orden: prices_specific_pct (desc), own_prices_pct (desc), same_url_pct (asc), models (desc).
@@ -46,6 +51,38 @@ def _is_specific(rec, key):
 
 
 BROKEN = ("not_found", "http_error", "unreachable")
+LANDING_SHARED = 5
+PRICE_SITE = ("price", "prices", "preise", "prix", "precios", "prezzi", "parts", "spare", "ersatzteil")
+
+
+def _price_site(url):
+    host = (url or "").split("/")[2].lower() if "//" in (url or "") else ""
+    return any(w in host for w in PRICE_SITE)
+
+
+def landing_counts(linkcheck):
+    """Cuántas URL declaradas distintas acaban en cada URL final."""
+    c = Counter()
+    for url, v in (linkcheck or {}).items():
+        fin = v.get("final_url")
+        if fin and v.get("state") == "ok":
+            c[_strip(fin)] += 1
+    return c
+
+
+def _strip(url):
+    return url.split("#")[0].split("?")[0].rstrip("/").lower()
+
+
+def lands_generic(linkcheck, ln, landings):
+    from .normalize import link_depth
+    c = _check(linkcheck, ln)
+    fin = c.get("final_url")
+    if c.get("state") != "ok" or not fin:
+        return False
+    if link_depth(fin) in GENERIC:
+        return True
+    return _strip(fin) != _strip(ln["url"]) and landings.get(_strip(fin), 0) >= LANDING_SHARED
 
 
 def _check(linkcheck, ln):
@@ -75,10 +112,14 @@ def _stats(recs, linkcheck=None):
     }
     if linkcheck is not None:
         pr = [_check(linkcheck, r["links"]["prices"]) for r in recs]
+        landings = landing_counts(linkcheck)
+        out["prices_lands_generic_pct"] = _pct(sum(lands_generic(linkcheck, r["links"]["prices"], landings)
+                                                   for r in recs), n)
         out["broken_any_pct"] = _pct(sum(any(_broken(linkcheck, r["links"][k]) for k in LINK_KEYS) for r in recs), n)
         out["prices_checked_pct"] = _pct(sum(bool(c.get("content")) for c in pr), n)
-        out["prices_shown_pct"] = _pct(sum(_is_specific(r, "prices") and c.get("content") == "prices"
-                                           for r, c in zip(recs, pr)), n)
+        out["prices_shown_pct"] = _pct(sum(c.get("content") == "prices" and (
+            _is_specific(r, "prices") or _price_site(c.get("final_url")) or _price_site(r["links"]["prices"].get("url")))
+            for r, c in zip(recs, pr)), n)
         out["prices_content"] = dict(Counter(c.get("content") or c.get("state") or "not_checked" for c in pr))
     return out
 
