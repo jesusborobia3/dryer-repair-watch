@@ -31,6 +31,8 @@ Contenido (solo para enlaces de precios que responden ok):
 import json
 import os
 import re
+import signal
+import threading
 import socket
 import ssl
 import sys
@@ -110,7 +112,34 @@ def classify_content(body, content_type, final_url):
     return "no_prices"
 
 
+HARD_TIMEOUT = 60
+
+
+class _Deadline(Exception):
+    pass
+
+
+def _alarm(signum, frame):
+    raise _Deadline()
+
+
 def _request(url, method, max_read):
+    """Petición con un límite duro: el timeout de urllib no corta un servidor que gotea."""
+    use_alarm = hasattr(signal, "SIGALRM") and threading.current_thread() is threading.main_thread()
+    if use_alarm:
+        old = signal.signal(signal.SIGALRM, _alarm)
+        signal.alarm(HARD_TIMEOUT)
+    try:
+        return _do_request(url, method, max_read)
+    except _Deadline:
+        raise TimeoutError(f"no answer in {HARD_TIMEOUT} s")
+    finally:
+        if use_alarm:
+            signal.alarm(0)
+            signal.signal(signal.SIGALRM, old)
+
+
+def _do_request(url, method, max_read):
     req = urllib.request.Request(url, method=method, headers={
         "User-Agent": UA, "Accept": "text/html,application/pdf,*/*;q=0.8"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:

@@ -123,3 +123,17 @@ class RunTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HardTimeoutTest(unittest.TestCase):
+    def test_slow_server_becomes_unreachable(self):
+        import time
+        old_t, old_do = cl.HARD_TIMEOUT, cl._do_request
+        cl.HARD_TIMEOUT = 1
+        cl._do_request = lambda url, method, max_read: time.sleep(5)
+        try:
+            r = cl.check_url("https://slow.test/", True)
+        finally:
+            cl.HARD_TIMEOUT, cl._do_request = old_t, old_do
+        self.assertEqual(r["state"], "unreachable")
+        self.assertIn("TimeoutError", r["error"])
