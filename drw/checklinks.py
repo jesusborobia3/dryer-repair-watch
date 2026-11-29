@@ -44,6 +44,7 @@ import zlib
 UA = "Mozilla/5.0 (compatible; DryerRepairWatch-linkcheck/0.1; +https://github.com/jesusborobia3/dryer-repair-watch)"
 TIMEOUT = 20
 PER_HOST_DELAY = 2.0
+HOST_GIVEUP = 5  # timeouts seguidos de un host: se deja para la próxima pasada sin contarlos
 MAX_READ = 65536
 MAX_READ_PRICES = 1_000_000
 SAVE_EVERY = 25
@@ -232,8 +233,12 @@ def run(urls, cache, price_urls=(), max_age_days=7, now=None, checker=check_url,
     if limit:
         todo = todo[:limit]
     last_hit = {}
+    streak = {}  # host -> [(url, valor previo)] de los timeouts seguidos
+    skipped = set()
     for i, url in enumerate(todo, 1):
         host = _host(url)
+        if host in skipped:
+            continue
         wait = PER_HOST_DELAY - (time.time() - last_hit.get(host, 0))
         if wait > 0:
             sleep(wait)
@@ -247,12 +252,34 @@ def run(urls, cache, price_urls=(), max_age_days=7, now=None, checker=check_url,
         res["checked_ts"] = int(now)
         res["checked_at"] = time.strftime("%Y-%m-%d", time.gmtime(now))
         cache["checked"][url] = res
+        if res["state"] == "unreachable":
+            streak.setdefault(host, []).append((url, cache_prev(prev)))
+            if len(streak[host]) >= HOST_GIVEUP:
+                for u, old in streak.pop(host):
+                    if old is None:
+                        cache["checked"].pop(u, None)
+                    else:
+                        cache["checked"][u] = old
+                skipped.add(host)
+                if log:
+                    log(f"host {host}: {HOST_GIVEUP} timeouts in a row, left for the next run")
+                continue
+        else:
+            streak.pop(host, None)
         if log:
             log(f"[{i}/{len(todo)}] {res['state']:<11} {res.get('content') or '':<14} {url}")
         if save and i % SAVE_EVERY == 0:
             save(cache)
     cache["updated_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now))
+    if skipped:
+        cache["skipped_hosts"] = sorted(skipped)
+    else:
+        cache.pop("skipped_hosts", None)
     return len(todo)
+
+
+def cache_prev(prev):
+    return dict(prev) if prev else None
 
 
 def save_cache(cache, path):

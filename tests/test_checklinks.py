@@ -137,3 +137,25 @@ class HardTimeoutTest(unittest.TestCase):
             cl.HARD_TIMEOUT, cl._do_request = old_t, old_do
         self.assertEqual(r["state"], "unreachable")
         self.assertIn("TimeoutError", r["error"])
+
+
+class HostGiveUpTest(unittest.TestCase):
+    def test_throttled_host_is_left_untouched(self):
+        prev = {"state": "ok", "code": 200, "checked_ts": 0, "content": "no_prices", "fail_streak": 0}
+        cache = {"checked": {"https://a/0": dict(prev)}}
+        calls = []
+
+        def checker(url, want):
+            calls.append(url)
+            if url.startswith("https://a/"):
+                return {"state": "unreachable", "code": None, "final_url": None, "error": "TimeoutError", "content": None}
+            return {"state": "ok", "code": 200, "final_url": url, "error": None, "content": None}
+
+        urls = [f"https://a/{i}" for i in range(10)] + ["https://b/1"]
+        cl.run(urls, cache, now=10 ** 9, checker=checker, sleep=lambda s: None)
+        a_calls = [u for u in calls if u.startswith("https://a/")]
+        self.assertEqual(len(a_calls), cl.HOST_GIVEUP)
+        self.assertEqual(cache["checked"]["https://a/0"]["state"], "ok")  # valor previo restaurado
+        self.assertFalse(any(k.startswith("https://a/") and k != "https://a/0" for k in cache["checked"]))
+        self.assertIn("https://b/1", cache["checked"])
+        self.assertEqual(cache["skipped_hosts"], ["a"])
