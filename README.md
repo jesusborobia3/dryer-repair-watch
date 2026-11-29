@@ -14,10 +14,16 @@ The link classification is a URL heuristic and can be wrong; see "Method".
 ## First snapshot (29 Nov 2026)
 
 - 6,269 dryer models from 278 brands.
-- 59 % of price links point to a specific page or PDF; 39 % point to a site root, a contact page or a login.
-- 62 % use the same URL for prices, repair instructions and parts.
-- Only 19 % have a price link that belongs to that model alone (AEG and Electrolux do it for every model).
+- 59 % have a spare-part price link that belongs to that model alone, but 60 % of all price links
+  end on a generic page once the redirects are followed (shop root, country selector, service page).
+- **Only 11.5 % lead to a page that shows prices**: mostly Candy, Hoover and Haier.
+- AEG and Electrolux give a link per model, and all of them redirect to the shop's country selector.
+- Bosch, Siemens, Miele and the Whirlpool brands give one service page for every model and every field.
+- Beko sends 99.8 % of its 500 models to a contact page; TCL asks for a login.
 - 34 % declare a repairability class, and 2,079 of those 2,132 are class A.
+
+The link check covers 1,526 distinct URLs. A link only counts as broken after failing twice,
+at least 20 hours apart.
 
 ## Method
 
