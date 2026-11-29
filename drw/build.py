@@ -13,6 +13,7 @@ from html import escape
 
 from .aggregate import (LINK_KEYS, MIN_MODELS_RANKED, aggregate, landing_counts,
                         price_verdict, totals)
+from .history import changes, load_history
 
 EPREL_SHEET = "https://eprel.ec.europa.eu/screen/product/tumbledryers20232534/{}"
 LINK_LABEL = {"prices": "Spare-part prices", "repair": "Repair instructions", "parts": "Parts availability"}
@@ -191,6 +192,38 @@ and national market surveillance authorities enforce compliance. If you think a 
 <a href="https://ec.europa.eu/docsroom/documents/48955">the competent national authority</a> (sector 23, “Eco-design and energy labelling”).</p>"""
 
 
+HIST_COLS = (("models", "Models"), ("prices_shown_pct", "Shows prices"),
+             ("prices_lands_generic_pct", "Ends generic"), ("broken_any_pct", "Broken link"),
+             ("prices_specific_pct", "Price link: specific"), ("class_declared_pct", "Class declared"))
+
+
+def history_section(history, names=None):
+    """Tabla semana a semana de los totales y marcas que cambiaron desde la semana anterior."""
+    if not history:
+        return ""
+    names = names or {}
+    head = "<tr><th>Week</th>" + "".join(f"<th data-type=num>{e(l)}</th>" for _, l in HIST_COLS) + "</tr>"
+    rows = []
+    for h in reversed(history):
+        t = h.get("totals", {})
+        cells = [f"<td>{e(h['week'])}</td>"]
+        for k, _ in HIST_COLS:
+            v = t.get(k)
+            cells.append(f"<td>{'–' if v is None else (v if k == 'models' else _pct(v))}</td>")
+        rows.append("<tr>" + "".join(cells) + "</tr>")
+    ch = changes(history)
+    if len(history) < 2:
+        moves = "<p class=\"note\">Changes per brand appear from the second week.</p>"
+    elif not ch:
+        moves = "<p class=\"note\">No brand moved by one point or more in “Shows prices” since last week.</p>"
+    else:
+        items = "".join(f'<li><a href="brand/{e(k)}.html">{e(names.get(k, k))}</a>: {_pct(a)} → {_pct(b)}</li>'
+                        for k, a, b in ch)
+        moves = f"<p>“Shows prices” moved since last week:</p><ul>{items}</ul>"
+    return (f'<h2>Week by week</h2><table class="sortable"><thead>{head}</thead>'
+            f'<tbody>{"".join(rows)}</tbody></table>{moves}')
+
+
 def load_checks(path, records=None):
     """Devuelve (checked, updated_at, % de URL distintas ya miradas)."""
     if not path or not os.path.exists(path):
@@ -205,7 +238,7 @@ def load_checks(path, records=None):
     return checked, c.get("updated_at"), coverage
 
 
-def build(snapshot_path, out_dir, checks_path=None):
+def build(snapshot_path, out_dir, checks_path=None, history_dir=None):
     with open(snapshot_path, encoding="utf-8") as f:
         snap = json.load(f)
     records = snap["records"]
@@ -215,6 +248,10 @@ def build(snapshot_path, out_dir, checks_path=None):
     os.makedirs(os.path.join(out_dir, "brand"))
     os.makedirs(os.path.join(out_dir, "data"))
     html, brands, t = ranking_page(records, snap["fetched_at"], checks, checked_at, coverage)
+    history = load_history(history_dir)
+    hist = history_section(history, {b["brand_key"]: b["brand"] for b in brands})
+    if hist:
+        html = html.replace('<p class="note">Hover', hist + '\n<p class="note">Hover', 1)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(html)
     landings = landing_counts(checks) if checks is not None else None
@@ -227,7 +264,9 @@ def build(snapshot_path, out_dir, checks_path=None):
     with open(os.path.join(out_dir, "about.html"), "w", encoding="utf-8") as f:
         f.write(page("Method", ABOUT))
     data = {"fetched_at": snap["fetched_at"], "links_checked_at": checked_at, "links_coverage_pct": coverage,
-            "source": snap["source"], "regulation": snap.get("regulation"), "totals": t, "brands": brands}
+            "source": snap["source"], "regulation": snap.get("regulation"), "totals": t, "brands": brands,
+            "history": [{"week": h["week"], "fetched_at": h.get("fetched_at"), "totals": h.get("totals", {})}
+                        for h in history]}
     with open(os.path.join(out_dir, "data", "brands.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     for name in ("style.css", "sort.js"):
@@ -239,5 +278,6 @@ if __name__ == "__main__":
     snap = sys.argv[1] if len(sys.argv) > 1 else "data/snapshot.json"
     out = sys.argv[2] if len(sys.argv) > 2 else "site"
     chk = sys.argv[3] if len(sys.argv) > 3 else "data/linkcheck.json"
-    n = build(snap, out, chk)
+    hist = sys.argv[4] if len(sys.argv) > 4 else "data/history"
+    n = build(snap, out, chk, hist)
     print(f"site/ built: {n} brand pages")

@@ -1,0 +1,65 @@
+name: Weekly update
+
+# Monday: download EPREL, check links, save the week, build and publish.
+# Tuesday: same run; links that failed on Monday are checked again (>= 20 h later),
+# so a failure is confirmed within the same ISO week. Links checked less than
+# 7 days ago come from the committed cache and are not requested again.
+# The link check stops after 40 minutes and goes on from the cache next run.
+on:
+  schedule:
+    - cron: "23 6 * * 1,2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest -v
+      - name: Download EPREL
+        # If EPREL is down the previous snapshot stays (it is only overwritten
+        # after a full download) and the week is rebuilt from it.
+        id: fetch
+        continue-on-error: true
+        run: python -m drw.fetch
+      - name: Check links
+        run: python -m drw.checklinks --budget-minutes 40
+      - name: Save week
+        run: python -m drw.history
+      - name: Build site
+        run: python -m drw.build
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Data: weekly update $(date -u +%Y-%m-%d)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Flag a failed download
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::warning::EPREL download failed; the site was rebuilt from the previous snapshot."
+          exit 1

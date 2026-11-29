@@ -1,6 +1,6 @@
 """Comprueba si las URL declaradas en EPREL abren y si el enlace de precios enseña precios.
 
-    python3 -m drw.checklinks [snapshot] [caché] [--max-age-days 7] [--limit N]
+    python3 -m drw.checklinks [snapshot] [caché] [--max-age-days 7] [--limit N] [--budget-minutes M]
 
 Adaptado del comprobador de PhoneRepairWatch. Para cada URL distinta hace un
 HEAD y, si falla, un GET. Las URL que alguna ficha usa como enlace de precios
@@ -296,9 +296,14 @@ def is_due(prev, now, max_age_days, want_content=False):
 
 
 def run(urls, cache, price_urls=(), max_age_days=7, now=None, checker=None,
-        sleep=time.sleep, log=None, limit=None, save=None):
-    """Comprueba las URL pendientes. Modifica cache y devuelve cuántas miró."""
+        sleep=time.sleep, log=None, limit=None, save=None, budget=None, clock=time.monotonic):
+    """Comprueba las URL pendientes. Modifica cache y devuelve cuántas miró.
+
+    budget: segundos como máximo; al pasarse se para y lo que falte queda para la
+    siguiente ejecución (la caché ya guardada sirve para reanudar).
+    """
     now = now or time.time()
+    start = clock()
     if checker is None:
         silent = {}
         checker = lambda u, want: check_url(u, want, silent=silent)
@@ -310,7 +315,14 @@ def run(urls, cache, price_urls=(), max_age_days=7, now=None, checker=None,
     last_hit = {}
     streak = {}  # host -> [(url, valor previo)] de los timeouts seguidos
     skipped = set()
+    done = 0
     for i, url in enumerate(todo, 1):
+        if budget is not None and clock() - start > budget:
+            cache["budget_stopped"] = len(todo) - i + 1
+            if log:
+                log(f"time budget of {budget:.0f} s used: {len(todo) - i + 1} URLs left for the next run")
+            break
+        done = i
         host = _host(url)
         if host in skipped:
             continue
@@ -345,12 +357,14 @@ def run(urls, cache, price_urls=(), max_age_days=7, now=None, checker=None,
             log(f"[{i}/{len(todo)}] {res['state']:<11} {res.get('content') or '':<14} {url}")
         if save and i % SAVE_EVERY == 0:
             save(cache)
+    else:
+        cache.pop("budget_stopped", None)
     cache["updated_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now))
     if skipped:
         cache["skipped_hosts"] = sorted(skipped)
     else:
         cache.pop("skipped_hosts", None)
-    return len(todo)
+    return done
 
 
 def cache_prev(prev):
@@ -377,6 +391,7 @@ def main(argv):
     argv = list(argv)
     max_age = _opt(argv, "--max-age-days", float) or 7
     limit = _opt(argv, "--limit", int)
+    budget = _opt(argv, "--budget-minutes", float)
     snap = argv[0] if argv else "data/snapshot.json"
     cache_path = argv[1] if len(argv) > 1 else "data/linkcheck.json"
     with open(snap, encoding="utf-8") as f:
@@ -384,7 +399,7 @@ def main(argv):
     cache = load_cache(cache_path)
     urls, prices = collect_urls(records)
     n = run(urls, cache, prices, max_age, log=lambda s: print(s, flush=True), limit=limit,
-            save=lambda c: save_cache(c, cache_path))
+            save=lambda c: save_cache(c, cache_path), budget=budget * 60 if budget else None)
     save_cache(cache, cache_path)
     from collections import Counter
     c = Counter(v["state"] for v in cache["checked"].values())

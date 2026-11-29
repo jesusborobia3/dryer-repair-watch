@@ -41,12 +41,25 @@ Contact details in EPREL records are never stored: only the fields the ranking u
 
 ```sh
 python3 -m drw.fetch          # writes data/snapshot.json (about 2 minutes)
-python3 -m drw.checklinks     # follows every distinct URL, resumable cache in data/linkcheck.json (slow)
+python3 -m drw.checklinks     # follows every distinct URL, resumable cache in data/linkcheck.json (slow;
+                              # --budget-minutes 40 stops in time and the next run goes on from the cache)
+python3 -m drw.history        # one summary per ISO week in data/history/ (re-runs in the same week overwrite it)
 python3 -m drw.build          # static site in site/ (ranking, one page per brand, method, data/brands.json)
 python3 -m unittest           # tests, no network
 ```
 
 Python 3.10+, standard library only.
+
+## Weekly update
+
+`.github/workflows/weekly.yml` runs on Monday and Tuesday at 06:23 UTC: tests, EPREL download,
+link check (at most 40 minutes), weekly summary, site build, commit of `data/` and deploy to Pages.
+The Tuesday run re-checks only the links that failed on Monday, so a broken link is confirmed
+by two failures at least 20 hours apart. If EPREL does not answer, the site is rebuilt from the
+previous snapshot and the run is marked as failed. `pages.yml` redeploys on every push to `main`.
+
+The front page shows a week-by-week table of the totals and the brands whose “Shows prices”
+share moved by one point or more since the previous week.
 
 ## Licence
 
