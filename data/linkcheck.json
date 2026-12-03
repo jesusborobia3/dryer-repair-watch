@@ -111,12 +111,12 @@
    "state": "ok"
   },
   "http://www.konbuy.cn/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -141,12 +141,12 @@
    "state": "ok"
   },
   "http://www.pitsos.gr/service": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -211,12 +211,12 @@
    "state": "ok"
   },
   "http://wwww.newpol.es": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -241,42 +241,42 @@
    "state": "ok"
   },
   "https://WWW.ELECSAN.COM": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000)",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://WWW.MEDIACOMVISION.COM": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://WWW.VASTFAST.IT": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://WWW.WLWCSAN.COM": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -351,12 +351,12 @@
    "state": "ok"
   },
   "https://auid.connectlife.io/find": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -501,44 +501,44 @@
    "state": "ok"
   },
   "https://elektrabregenz.com/service/hilfezentrum": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://elkjop-nordic.webflow.io/why-and-how#sustainability": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://elkjop-nordic.webflow.io/why-and-how#sustainabilityÍ": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://elsalg.dk/scandomestic-tdh8wa2-med-4-ars-garanti-kondenstorretumbler-med-varmepumpe": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
-   "code": 404,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
+   "code": null,
    "content": null,
-   "error": null,
-   "fail_streak": 1,
+   "error": "TimeoutError: The read operation timed out",
+   "fail_streak": 2,
    "final_url": null,
-   "state": "not_found"
+   "state": "unreachable"
   },
   "https://elvita.se/support": {
    "checked_at": "2026-11-29",
@@ -841,12 +841,12 @@
    "state": "ok"
   },
   "https://keten.bg/bg/rezervni-chasti/rezervni-chasti-za-sushilni": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 500,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
@@ -881,12 +881,12 @@
    "state": "ok"
   },
   "https://labirent-witgoed.nl/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1000)",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -911,12 +911,12 @@
    "state": "ok"
   },
   "https://mda.russellhobbs.com/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -981,12 +981,12 @@
    "state": "ok"
   },
   "https://perfektservice.cz": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -1151,12 +1151,12 @@
    "state": "ok"
   },
   "https://samsung.sparepartservice.shop": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -1331,12 +1331,12 @@
    "state": "ok"
   },
   "https://sharphome.eu/pages/con": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -1361,12 +1361,12 @@
    "state": "ok"
   },
   "https://shop.electrolux.ch/de/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: The read operation timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -1401,12 +1401,12 @@
    "state": "ok"
   },
   "https://support.arctic.ro": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "gaierror: [Errno -5] No address associated with hostname",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -13475,12 +13475,12 @@
    "state": "ok"
   },
   "https://tesla.info": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -13515,72 +13515,72 @@
    "state": "ok"
   },
   "https://vestel-germany.de/de/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://vestel-poland.com/pl/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://vestel.sparepartservice.shop": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://vestel.sparepartservice.shop/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://vestel.sparepartservice.shop/eshopmvc/index?g7=1332840N&": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://vivax.com/en/out-of-warranty-service-support/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://vivax.com/hr/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -13595,24 +13595,24 @@
    "state": "ok"
   },
   "https://ww.sbelectronics.nl": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.FRIAC.com": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
-   "code": null,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
+   "code": 404,
    "content": null,
-   "error": "TimeoutError: The read operation timed out",
-   "fail_streak": 1,
+   "error": null,
+   "fail_streak": 2,
    "final_url": null,
-   "state": "unreachable"
+   "state": "not_found"
   },
   "https://www.allsing.net/": {
    "checked_at": "2026-11-29",
@@ -13765,22 +13765,22 @@
    "state": "ok"
   },
   "https://www.arielli.bg": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 503,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
   "https://www.avtera.rs": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -13795,12 +13795,12 @@
    "state": "ok"
   },
   "https://www.barni.it/manuali": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -13815,12 +13815,12 @@
    "state": "ok"
   },
   "https://www.belling.ie": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -13835,12 +13835,12 @@
    "state": "ok"
   },
   "https://www.boulanger.com/info/assistance": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 400,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
@@ -13855,12 +13855,12 @@
    "state": "ok"
   },
   "https://www.cafom.com": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cafom.c",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -14095,12 +14095,12 @@
    "state": "ok"
   },
   "https://www.electrolux.it/support": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: The read operation timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -14285,14 +14285,14 @@
    "state": "ok"
   },
   "https://www.friac.com": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
-   "code": null,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
+   "code": 404,
    "content": null,
-   "error": "TimeoutError: The read operation timed out",
-   "fail_streak": 1,
+   "error": null,
+   "fail_streak": 2,
    "final_url": null,
-   "state": "unreachable"
+   "state": "not_found"
   },
   "https://www.g3concepts.fr/": {
    "checked_at": "2026-11-29",
@@ -14335,42 +14335,42 @@
    "state": "ok"
   },
   "https://www.givesit.it": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 500,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
   "https://www.givesit.it/cerca-assistenza/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 500,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
   "https://www.givesit.it/download": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 500,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
   "https://www.givesit.it/download/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 500,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
@@ -14605,12 +14605,12 @@
    "state": "ok"
   },
   "https://www.jinshuai.com": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -14635,22 +14635,22 @@
    "state": "ok"
   },
   "https://www.jocel.pt/produto/maquina-de-secar-roupa-jsr013965/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 503,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
   "https://www.jocel.pt/produto/maquina-de-secar-roupa-jsr013972/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 503,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
@@ -15065,42 +15065,42 @@
    "state": "blocked"
   },
   "https://www.orima.pt/assistencia-pos-venda": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.orima.pt/produto/5603883214479-SECADOR+ROUPA+ORIMA+ORBC84": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.orima.pt/produto/5603883214486-SECADOR+ROUPA+ORIMA+ORBC101": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
   "https://www.orima.pt/produto/5603883214493-SECADOR+ROUPA+ORIMA+ORBC120": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -15235,12 +15235,12 @@
    "state": "ok"
   },
   "https://www.radiopopular.pt/acessorios-pecas": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -15335,12 +15335,12 @@
    "state": "ok"
   },
   "https://www.scandomestiv.dk": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "gaierror: [Errno -2] Name or service not known",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -15385,12 +15385,12 @@
    "state": "ok"
   },
   "https://www.serviceitwash.it/download/serivce_manual/dryer.pdf": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -15445,22 +15445,22 @@
    "state": "ok"
   },
   "https://www.sideme.fr": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.sideme.fr/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "TimeoutError: timed out",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -15545,22 +15545,22 @@
    "state": "ok"
   },
   "https://www.telefunken-home.it/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 500,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
   "https://www.telefunken-home.it/contattaci/": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 500,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "http_error"
   },
@@ -15655,12 +15655,12 @@
    "state": "ok"
   },
   "https://www.verkkokauppa.com/fi/product/1068334/Strome-HDP381T-02-kuivausrumpu": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": 404,
    "content": null,
    "error": null,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "not_found"
   },
@@ -15685,12 +15685,12 @@
    "state": "blocked"
   },
   "https://www.vestel.com": {
-   "checked_at": "2026-11-29",
-   "checked_ts": 1795961804,
+   "checked_at": "2026-12-03",
+   "checked_ts": 1796321796,
    "code": null,
    "content": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "final_url": null,
    "state": "unreachable"
   },
@@ -15805,5 +15805,5 @@
    "state": "blocked"
   }
  },
- "updated_at": "2026-11-29T17:33:43Z"
+ "updated_at": "2026-12-03T18:16:36Z"
 }

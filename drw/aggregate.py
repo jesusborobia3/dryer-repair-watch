@@ -13,7 +13,8 @@ Métricas (solo lo declarado en EPREL, sin visitar los enlaces):
 - class_declared_pct y classes: clase de reparabilidad declarada (A-E).
 
 Con la caché del comprobador (data/linkcheck.json), además:
-- broken_any_pct: % con algún enlace roto confirmado (dos pasadas);
+- broken_any_pct: % con algún enlace roto confirmado (dos pasadas; un "unreachable" solo
+  si el dominio no existe o el certificado ha caducado, ver DEAD_ERRORS);
 - prices_shown_pct: % cuyo enlace de precios abre y enseña importes en euros, siempre
   que sea concreto o lleve a un sitio dedicado a precios o recambios (PRICE_SITE): la
   portada de una tienda con precios de electrodomésticos no cuenta;
@@ -99,9 +100,23 @@ def _check(linkcheck, ln):
     return (linkcheck or {}).get(ln.get("url") or "", {}) if ln.get("url") else {}
 
 
+# Un "unreachable" solo cuenta como roto si el fallo no puede ser un muro anti-robots:
+# el dominio no existe o el certificado está caducado o es de otro dominio. Los timeouts y
+# los fallos de TLS ambiguos (p. ej. Electrolux, que no contesta a la caja ni a otros
+# robots pero sí a un navegador) se tratan como "no verificable".
+DEAD_ERRORS = ("gaierror", "certificate has expired", "Hostname mismatch")
+
+
+def dead_unreachable(c):
+    err = c.get("error") or ""
+    return any(e in err for e in DEAD_ERRORS)
+
+
 def _broken(linkcheck, ln):
     c = _check(linkcheck, ln)
-    return c.get("state") in BROKEN and c.get("fail_streak", 1) >= 2
+    if c.get("state") not in BROKEN or c.get("fail_streak", 1) < 2:
+        return False
+    return c.get("state") != "unreachable" or dead_unreachable(c)
 
 
 def _stats(recs, linkcheck=None):

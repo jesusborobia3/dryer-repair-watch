@@ -176,8 +176,8 @@ For pages that open, the checker reads the text and looks for euro amounts and f
 A shop home page full of appliance prices does not count.</li>
 <li><b>Ends generic</b>: after redirects the price link ends on a site root or contact page, or on a page that five or more different declared URLs end on
 (for example, per-model links that all redirect to the same country picker).</li>
-<li><b>Broken link</b>: one of the three links answered 404, another error code, or nothing, on two checks at least 20 hours apart.
-Servers that refuse robots (401, 403, 429) count as “blocks robots”, not as broken.</li>
+<li><b>Broken link</b>: one of the three links answered 404 or another error code, or its domain does not exist or has an expired or wrong certificate, on two checks at least 20 hours apart.
+Servers that refuse robots (401, 403, 429) or simply time out count as “blocks robots”, not as broken: some big brands (Electrolux, AEG) do not answer automated checks at all.</li>
 </ul>
 <p>Brands with fewer than five models are listed separately. Brand names typed differently in EPREL are merged with a short reviewed list in <code>drw/brands.py</code>.</p>
 <p>EPREL sheets include the contact details of the person who registered them. This project never stores them.</p>

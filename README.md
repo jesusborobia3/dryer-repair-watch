@@ -22,8 +22,12 @@ The link classification is a URL heuristic and can be wrong; see "Method".
 - Beko sends 99.8 % of its 500 models to a contact page; TCL asks for a login.
 - 34 % declare a repairability class, and 2,079 of those 2,132 are class A.
 
+- 2.7 % have a confirmed broken link (second check on 3 Dec 2026). Hisense is the worst big brand
+  (16.5 %, 404 pages); Daewoo's 55 links time out and count as "not verifiable", not broken.
+
 The link check covers 1,526 distinct URLs. A link only counts as broken after failing twice,
-at least 20 hours apart.
+at least 20 hours apart, and a timeout never counts as broken (some big brands, such as
+Electrolux and AEG, do not answer automated checks).
 
 ## Method
 

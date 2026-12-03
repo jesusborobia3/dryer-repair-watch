@@ -6,11 +6,11 @@ Target: public repo `dryer-repair-watch` on the project's GitHub account, site o
 ## Before the first push
 
 - [x] First link-check pass complete (1,526 distinct URLs, commit `c68a2ed`).
-- [ ] Second link-check pass (>= 20 h after the first, so from 2026-11-30 ~14:00 UTC) so that
+- [x] Second link-check pass (done 2026-12-03) (>= 20 h after the first, so from 2026-11-30 ~14:00 UTC) so that
       "broken link" counts two failures. Then commit `data/linkcheck.json`.
-- [ ] `python3 -m drw.history && python3 -m drw.build && python3 -m unittest` green.
+- [x] `python3 -m drw.history && python3 -m drw.build && python3 -m unittest` green.
 - [x] `data/snapshot.json` has no contact fields (`tests/test_normalize.py` checks it).
-- [ ] Replace the "Facts for posts" numbers below with the ones after the second pass.
+- [x] Replace the "Facts for posts" numbers below with the ones after the second pass.
 
 ## Publish
 
@@ -28,7 +28,7 @@ Target: public repo `dryer-repair-watch` on the project's GitHub account, site o
 - Topics: `right-to-repair`, `ecodesign`, `eprel`, `open-data`, `tumble-dryer`, `eu`.
 - Website: the Pages URL.
 
-## Facts for posts (first pass, 2026-11-29)
+## Facts for posts (first pass 2026-11-29, second pass 2026-12-03)
 
 - 6,269 tumble dryers from 278 brands registered in EPREL under Regulation (EU) 2023/2534.
 - 59.4 % have a spare-part price link that belongs to that model alone, but 60.1 % of all price
@@ -41,6 +41,8 @@ Target: public repo `dryer-repair-watch` on the project's GitHub account, site o
   for every model and for all three fields; no prices on it.
 - Beko (500 models) points 99.8 % of them to a contact page. TCL asks for a login.
 - LG gives a PDF for 287 models in which no prices can be read automatically.
+- 2.7 % have a confirmed broken link (two failures 20 h+ apart; timeouts excluded). Hisense:
+  16.5 % (404). Gorenje: 6.2 %.
 - 34 % declare a repairability class, and 2,079 of those 2,132 are class A. The class goes on the
   energy label from 1 January 2027.
 

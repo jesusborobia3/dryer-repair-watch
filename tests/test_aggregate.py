@@ -56,6 +56,16 @@ class WithLinkcheck(unittest.TestCase):
         self.assertEqual(totals(recs, lc)["broken_any_pct"], 0.0)
         self.assertNotIn("prices_shown_pct", totals(recs))
 
+    def test_timeout_is_not_broken_but_dns_is(self):
+        recs = normalize([hit(1)])
+        p = recs[0]["links"]["prices"]["url"]
+        lc = {p: {"state": "unreachable", "fail_streak": 2, "error": "TimeoutError: timed out"}}
+        self.assertEqual(totals(recs, lc)["broken_any_pct"], 0.0)
+        lc[p]["error"] = "gaierror: [Errno -2] Name or service not known"
+        self.assertEqual(totals(recs, lc)["broken_any_pct"], 100.0)
+        lc[p]["error"] = "SSLCertVerificationError: certificate has expired"
+        self.assertEqual(totals(recs, lc)["broken_any_pct"], 100.0)
+
 
 class Landing(unittest.TestCase):
     def test_many_model_links_to_one_selector(self):
