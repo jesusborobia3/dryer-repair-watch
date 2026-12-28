@@ -51,8 +51,8 @@
    "state": "ok"
   },
   "http://www.centrocasalinga.com": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "login",
    "error": null,
@@ -151,8 +151,8 @@
    "state": "not_found"
   },
   "http://www.rommer.es": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -281,8 +281,8 @@
    "state": "unreachable"
   },
   "https://ardesto.com/en/products/dryer-ardesto-heat-pump-black-mars-8kg-a-65cm-display-drum-lighting-grey/": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -371,14 +371,14 @@
    "state": "ok"
   },
   "https://ceem.at": {
-   "checked_at": "2026-12-22",
-   "checked_ts": 1797949562,
-   "code": 500,
-   "content": null,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
+   "code": 200,
+   "content": "no_prices",
    "error": null,
-   "fail_streak": 1,
-   "final_url": null,
-   "state": "http_error"
+   "fail_streak": 0,
+   "final_url": "https://ceem.at",
+   "state": "ok"
   },
   "https://centrumelektroniki.pl/images//gpsr/user_manual/74708_user_manual.pdf": {
    "checked_at": "2026-12-22",
@@ -431,8 +431,8 @@
    "state": "ok"
   },
   "https://content.nabo.at": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": null,
    "error": null,
@@ -761,8 +761,8 @@
    "state": "ok"
   },
   "https://halsner.com/#product": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -771,8 +771,8 @@
    "state": "ok"
   },
   "https://halsner.com/#service": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": null,
    "error": null,
@@ -1121,8 +1121,8 @@
    "state": "ok"
   },
   "https://power.no": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1161,8 +1161,8 @@
    "state": "ok"
   },
   "https://salora.nl/product/salora-dhp10145": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": null,
    "error": null,
@@ -1261,8 +1261,8 @@
    "state": "ok"
   },
   "https://sbelectronics.nl/contact": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1311,12 +1311,12 @@
    "state": "ok"
   },
   "https://serviceitwash.it/": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
@@ -1562,8 +1562,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002326": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1642,8 +1642,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002341": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1672,8 +1672,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002419": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1682,8 +1682,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002420": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1702,8 +1702,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002422": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1722,8 +1722,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002427": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1732,8 +1732,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002428": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1742,8 +1742,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002429": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1752,8 +1752,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002430": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1762,8 +1762,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002431": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1772,8 +1772,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002432": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1782,8 +1782,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002433": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1802,8 +1802,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002435": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1812,8 +1812,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002445": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1832,8 +1832,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002450": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1852,8 +1852,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002459": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1862,8 +1862,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002460": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1872,8 +1872,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002461": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1882,8 +1882,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002464": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1892,8 +1892,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002473": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1902,8 +1902,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002474": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1912,8 +1912,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002503": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1922,8 +1922,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002507": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1932,8 +1932,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002509": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1942,8 +1942,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002513": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1962,8 +1962,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002545": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1972,8 +1972,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916002612": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -1992,8 +1992,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916097930": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2032,8 +2032,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916098000": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2112,8 +2112,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099238": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2152,8 +2152,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099254": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2182,8 +2182,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099258": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2212,8 +2212,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099262": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2242,8 +2242,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099268": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2272,8 +2272,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099274": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2412,8 +2412,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099296": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2452,8 +2452,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099301": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2462,8 +2462,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099302": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2562,8 +2562,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099318": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2572,8 +2572,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099320": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2632,8 +2632,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099349": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2722,8 +2722,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099362": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2732,8 +2732,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099363": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2832,8 +2832,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099378": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2902,8 +2902,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099391": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2922,8 +2922,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099393": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2952,8 +2952,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099398": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2972,8 +2972,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099402": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -2982,8 +2982,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099414": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3042,8 +3042,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099498": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3072,8 +3072,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099521": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3102,8 +3102,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099530": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3152,8 +3152,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099536": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3322,8 +3322,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099617": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3332,8 +3332,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099619": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3422,8 +3422,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099657": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3432,8 +3432,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099658": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3542,8 +3542,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099701": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3552,8 +3552,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099702": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3562,8 +3562,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099704": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3612,8 +3612,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099857": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3662,8 +3662,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099862": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3672,8 +3672,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099871": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3692,8 +3692,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099914": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3792,8 +3792,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099967": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3852,8 +3852,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916099979": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3872,8 +3872,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900018": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3882,8 +3882,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900020": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3902,8 +3902,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900023": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -3912,8 +3912,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900026": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4042,8 +4042,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900048": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4062,8 +4062,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900050": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4072,8 +4072,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900051": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4182,8 +4182,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900113": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4252,8 +4252,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900158": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4282,8 +4282,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900162": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4332,8 +4332,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900172": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4382,8 +4382,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900180": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4392,8 +4392,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900181": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4432,8 +4432,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900185": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4442,8 +4442,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900186": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4472,8 +4472,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900189": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4592,8 +4592,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900216": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4622,8 +4622,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900219": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4682,8 +4682,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900253": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4942,8 +4942,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900290": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -4992,8 +4992,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900301": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5002,8 +5002,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900305": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5042,8 +5042,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900318": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5082,8 +5082,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900323": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5112,8 +5112,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900327": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5122,8 +5122,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900328": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5182,8 +5182,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900350": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5232,8 +5232,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900371": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5282,8 +5282,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900390": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5302,8 +5302,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900392": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5322,8 +5322,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900396": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5342,8 +5342,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900398": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5362,8 +5362,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900401": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5432,8 +5432,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900429": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5492,8 +5492,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900456": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5552,8 +5552,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900475": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5752,8 +5752,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900511": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5852,8 +5852,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900521": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5942,8 +5942,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900530": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -5982,8 +5982,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900534": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -6152,8 +6152,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900586": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -6262,8 +6262,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900640": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -6732,8 +6732,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900758": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -6742,8 +6742,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900760": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -6752,8 +6752,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900762": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -6792,8 +6792,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900766": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -6892,8 +6892,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900800": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -7262,8 +7262,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900863": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -7272,8 +7272,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900868": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -7342,8 +7342,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900879": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -7392,8 +7392,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900890": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -7402,8 +7402,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916900891": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -7692,8 +7692,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/AEG/916901017": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -7713,8 +7713,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002301": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop gave no answer: TimeoutError: The read operation timed out",
@@ -7812,11 +7812,11 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002313": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop known silent (www.electrolux.com), not requested",
+   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
@@ -7834,19 +7834,19 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002317": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop known silent (www.electrolux.com), not requested",
+   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002343": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -7867,8 +7867,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002346": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -7889,8 +7889,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002348": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -7922,11 +7922,11 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002448": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
+   "error": "final hop known silent (www.electrolux.com), not requested",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
@@ -7944,30 +7944,30 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002453": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
+   "error": "final hop known silent (www.electrolux.com), not requested",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002456": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
+   "error": "final hop known silent (www.electrolux.com), not requested",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002465": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -7977,8 +7977,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002466": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -7988,8 +7988,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002467": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -7999,8 +7999,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002468": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8021,8 +8021,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002470": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8087,8 +8087,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002516": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8098,8 +8098,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002517": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8120,8 +8120,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002521": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8142,8 +8142,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002544": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8153,8 +8153,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916002606": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8186,22 +8186,22 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916098546": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
+   "error": "final hop known silent (www.electrolux.com), not requested",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916098558": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
+   "error": "final hop known silent (www.electrolux.com), not requested",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
@@ -8252,11 +8252,11 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916098590": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
-   "error": "final hop gave no answer: TimeoutError: The read operation timed out",
+   "error": "final hop known silent (www.electrolux.com), not requested",
    "fail_streak": 0,
    "final_url": null,
    "redirected_to": "https://www.electrolux.com/shop/",
@@ -8307,8 +8307,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916098824": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8373,8 +8373,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916098861": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8450,8 +8450,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099008": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8549,8 +8549,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099103": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8571,8 +8571,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099105": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8615,8 +8615,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099163": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8879,8 +8879,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099527": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -8890,8 +8890,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099532": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9220,8 +9220,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099845": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9231,8 +9231,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099846": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9385,8 +9385,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099883": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9396,8 +9396,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099884": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9407,8 +9407,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099885": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9418,8 +9418,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099887": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9451,8 +9451,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099896": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9473,8 +9473,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099900": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9484,8 +9484,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099901": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9506,8 +9506,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099905": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9539,8 +9539,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099909": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9550,8 +9550,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099910": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9583,8 +9583,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099915": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9594,8 +9594,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099916": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9616,8 +9616,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099918": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9627,8 +9627,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099919": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9638,8 +9638,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099920": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9649,8 +9649,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099921": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9660,8 +9660,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099923": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9671,8 +9671,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099924": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9682,8 +9682,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099926": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9693,8 +9693,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099927": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9704,8 +9704,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099928": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9715,8 +9715,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099930": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9726,8 +9726,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099931": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9737,8 +9737,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099932": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9748,8 +9748,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099933": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9759,8 +9759,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099934": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9770,8 +9770,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099935": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9781,8 +9781,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099936": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9803,8 +9803,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099938": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9814,8 +9814,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099939": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9825,8 +9825,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099943": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9836,8 +9836,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099944": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9847,8 +9847,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099945": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9858,8 +9858,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099946": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9869,8 +9869,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099947": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9891,8 +9891,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099949": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9902,8 +9902,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099950": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9935,8 +9935,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099953": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -9968,8 +9968,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099958": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10001,8 +10001,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099980": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10056,8 +10056,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099998": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10067,8 +10067,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916099999": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10078,8 +10078,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900000": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10089,8 +10089,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900003": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10111,8 +10111,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900007": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10122,8 +10122,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900009": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10133,8 +10133,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900010": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10144,8 +10144,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900011": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10210,8 +10210,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900040": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10221,8 +10221,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900041": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10309,8 +10309,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900076": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10342,8 +10342,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900091": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10364,8 +10364,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900100": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10375,8 +10375,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900101": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10397,8 +10397,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900104": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10408,8 +10408,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900105": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10441,8 +10441,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900110": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10452,8 +10452,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900111": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10463,8 +10463,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900112": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10496,8 +10496,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900118": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10507,8 +10507,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900119": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10529,8 +10529,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900121": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10540,8 +10540,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900122": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10562,8 +10562,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900124": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10573,8 +10573,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900125": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10584,8 +10584,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900126": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10595,8 +10595,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900130": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10606,8 +10606,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900133": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10617,8 +10617,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900134": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10628,8 +10628,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900135": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10650,8 +10650,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900141": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10661,8 +10661,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900142": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10672,8 +10672,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900143": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10683,8 +10683,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900144": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10694,8 +10694,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900145": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10705,8 +10705,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900146": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10716,8 +10716,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900147": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10727,8 +10727,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900148": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10738,8 +10738,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900149": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10749,8 +10749,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900150": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10760,8 +10760,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900152": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10782,8 +10782,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900154": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10793,8 +10793,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900155": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10804,8 +10804,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900156": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10815,8 +10815,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900157": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10826,8 +10826,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900166": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10837,8 +10837,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900167": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10848,8 +10848,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900168": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10870,8 +10870,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900170": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10881,8 +10881,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900196": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10903,8 +10903,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900199": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10914,8 +10914,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900200": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10925,8 +10925,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900201": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10936,8 +10936,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900202": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10947,8 +10947,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900203": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10958,8 +10958,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900204": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10969,8 +10969,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900208": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -10980,8 +10980,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900209": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11002,8 +11002,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900213": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11013,8 +11013,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900230": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11024,8 +11024,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900232": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11035,8 +11035,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900233": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11046,8 +11046,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900235": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11057,8 +11057,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900236": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11068,8 +11068,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900237": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11079,8 +11079,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900238": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11090,8 +11090,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900239": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11101,8 +11101,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900240": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11112,8 +11112,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900241": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11123,8 +11123,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900244": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11134,8 +11134,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900266": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11145,8 +11145,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900267": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11156,8 +11156,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900268": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11167,8 +11167,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900275": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11178,8 +11178,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900276": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11189,8 +11189,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900294": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11200,8 +11200,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900302": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11211,8 +11211,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900303": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11244,8 +11244,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900307": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11255,8 +11255,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900308": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11266,8 +11266,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900309": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11288,8 +11288,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900313": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11299,8 +11299,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900314": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11310,8 +11310,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900315": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11321,8 +11321,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900316": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11332,8 +11332,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900325": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11343,8 +11343,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900332": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11354,8 +11354,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900334": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11365,8 +11365,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900335": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11376,8 +11376,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900336": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11387,8 +11387,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900337": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11398,8 +11398,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900338": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11409,8 +11409,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900339": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11420,8 +11420,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900340": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11431,8 +11431,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900341": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11442,8 +11442,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900342": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11453,8 +11453,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900343": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11464,8 +11464,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900344": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11475,8 +11475,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900345": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11486,8 +11486,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900348": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11497,8 +11497,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900352": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11508,8 +11508,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900353": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11530,8 +11530,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900356": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11541,8 +11541,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900361": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11552,8 +11552,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900362": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11563,8 +11563,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900364": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11574,8 +11574,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900365": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11585,8 +11585,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900366": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11596,8 +11596,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900367": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11607,8 +11607,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900368": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11618,8 +11618,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900369": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11629,8 +11629,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900370": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11640,8 +11640,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900374": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11651,8 +11651,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900375": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11662,8 +11662,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900376": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11673,8 +11673,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900379": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11684,8 +11684,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900380": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11695,8 +11695,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900381": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11706,8 +11706,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900382": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11717,8 +11717,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900383": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11728,8 +11728,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900385": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11739,8 +11739,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900388": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11750,8 +11750,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900389": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11761,8 +11761,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900393": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11772,8 +11772,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900400": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11783,8 +11783,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900402": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11805,8 +11805,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900407": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11816,8 +11816,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900408": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11827,8 +11827,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900409": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11849,8 +11849,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900415": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11860,8 +11860,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900416": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11871,8 +11871,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900421": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11882,8 +11882,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900422": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11893,8 +11893,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900423": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11904,8 +11904,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900425": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11915,8 +11915,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900435": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11926,8 +11926,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900436": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11937,8 +11937,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900437": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11959,8 +11959,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900439": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11970,8 +11970,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900440": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11981,8 +11981,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900441": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -11992,8 +11992,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900443": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12003,8 +12003,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900444": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12014,8 +12014,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900446": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12025,8 +12025,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900447": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12036,8 +12036,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900448": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12047,8 +12047,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900449": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12058,8 +12058,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900450": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12069,8 +12069,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900453": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12080,8 +12080,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900455": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12091,8 +12091,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900457": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12102,8 +12102,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900461": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12113,8 +12113,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900462": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12124,8 +12124,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900465": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12135,8 +12135,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900466": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12146,8 +12146,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900467": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12157,8 +12157,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900468": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12168,8 +12168,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900469": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12179,8 +12179,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900470": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12190,8 +12190,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900471": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12201,8 +12201,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900472": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12212,8 +12212,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900488": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12223,8 +12223,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900489": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12245,8 +12245,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900491": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12256,8 +12256,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900492": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12267,8 +12267,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900493": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12278,8 +12278,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900494": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12289,8 +12289,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900495": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12300,8 +12300,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900503": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12311,8 +12311,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900504": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12322,8 +12322,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900506": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12333,8 +12333,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900509": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12344,8 +12344,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900535": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12355,8 +12355,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900538": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12366,8 +12366,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900541": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12377,8 +12377,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900553": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12388,8 +12388,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900554": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12410,8 +12410,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900558": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12421,8 +12421,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900564": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12432,8 +12432,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900565": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12443,8 +12443,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900566": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12454,8 +12454,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900567": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12465,8 +12465,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900568": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12476,8 +12476,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900569": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12487,8 +12487,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900570": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12498,8 +12498,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900571": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12509,8 +12509,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900572": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12520,8 +12520,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900573": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12531,8 +12531,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900574": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12542,8 +12542,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900575": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12553,8 +12553,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900580": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12564,8 +12564,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900592": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12575,8 +12575,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900594": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12586,8 +12586,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900599": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12597,8 +12597,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900600": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12608,8 +12608,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900601": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12619,8 +12619,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900620": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12630,8 +12630,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900621": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12641,8 +12641,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900625": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12652,8 +12652,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900626": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12663,8 +12663,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900627": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12674,8 +12674,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900628": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12685,8 +12685,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900629": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12696,8 +12696,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900631": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12707,8 +12707,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900636": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12718,8 +12718,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900665": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12729,8 +12729,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900666": {
-   "checked_at": "2026-12-21",
-   "checked_ts": 1797868304,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12740,8 +12740,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900673": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12751,8 +12751,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900674": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12762,8 +12762,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900675": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12773,8 +12773,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900676": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12784,8 +12784,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900678": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12795,8 +12795,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900679": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12806,8 +12806,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900680": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12817,8 +12817,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900684": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12828,8 +12828,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900685": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12839,8 +12839,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900686": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12850,8 +12850,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900687": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12861,8 +12861,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900690": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12872,8 +12872,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900691": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12883,8 +12883,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900692": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12894,8 +12894,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900693": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12905,8 +12905,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900694": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12916,8 +12916,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900695": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12927,8 +12927,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900696": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12938,8 +12938,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900701": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12949,8 +12949,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900704": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12960,8 +12960,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900705": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12971,8 +12971,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900708": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12982,8 +12982,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900709": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -12993,8 +12993,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900711": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13004,8 +13004,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900736": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13015,8 +13015,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900738": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13048,8 +13048,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900759": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13059,8 +13059,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900761": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13070,8 +13070,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900768": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13081,8 +13081,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900769": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13092,8 +13092,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900770": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13103,8 +13103,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900771": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13114,8 +13114,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900780": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13125,8 +13125,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900782": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13136,8 +13136,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900783": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13147,8 +13147,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900784": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13158,8 +13158,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900785": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13169,8 +13169,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900786": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13180,8 +13180,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900787": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13191,8 +13191,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900788": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13202,8 +13202,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900789": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13213,8 +13213,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900790": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13224,8 +13224,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900791": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13235,8 +13235,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900793": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13246,8 +13246,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900794": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13268,8 +13268,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900805": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13279,8 +13279,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900806": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13290,8 +13290,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900811": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13301,8 +13301,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900822": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13312,8 +13312,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900823": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13323,8 +13323,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900824": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13334,8 +13334,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900825": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13345,8 +13345,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900841": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13356,8 +13356,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900843": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13367,8 +13367,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900844": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13378,8 +13378,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900845": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13389,8 +13389,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900846": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13400,8 +13400,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900848": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13411,8 +13411,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900849": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13422,8 +13422,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900851": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13433,8 +13433,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900852": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13444,8 +13444,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900855": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13455,8 +13455,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900856": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13466,8 +13466,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900858": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13477,8 +13477,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900864": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13488,8 +13488,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900865": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13499,8 +13499,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900866": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13510,8 +13510,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900867": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13521,8 +13521,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900869": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13532,8 +13532,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900870": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13543,8 +13543,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900876": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13554,8 +13554,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900878": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13565,8 +13565,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900883": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13576,8 +13576,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900884": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13587,8 +13587,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900885": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13598,8 +13598,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900886": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13609,8 +13609,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900887": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13620,8 +13620,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900901": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13631,8 +13631,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900902": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13642,8 +13642,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900903": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13653,8 +13653,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900904": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13664,8 +13664,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900907": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13675,8 +13675,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900912": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13686,8 +13686,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900914": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13697,8 +13697,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900915": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13708,8 +13708,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900917": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13719,8 +13719,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900918": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13730,8 +13730,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900923": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13741,8 +13741,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900925": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13752,8 +13752,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900926": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13763,8 +13763,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900939": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13774,8 +13774,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900940": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13785,8 +13785,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900941": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13796,8 +13796,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900944": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13807,8 +13807,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900945": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13818,8 +13818,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900946": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13829,8 +13829,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900947": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13840,8 +13840,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900948": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13851,8 +13851,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900949": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13862,8 +13862,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900953": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13873,8 +13873,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900959": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13884,8 +13884,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900963": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13895,8 +13895,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900964": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13906,8 +13906,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900969": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13917,8 +13917,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916900970": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13928,8 +13928,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Electrolux/916901014": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop known silent (www.electrolux.com), not requested",
@@ -13939,8 +13939,8 @@
    "state": "blocked"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Faure/916099076": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "final hop gave no answer: gaierror: [Errno -2] Name or service not known",
@@ -13960,8 +13960,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Zanussi/916098946": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -13970,8 +13970,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Zanussi/916098947": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -13980,8 +13980,8 @@
    "state": "ok"
   },
   "https://support.electroluxgroup.eu/external/PretaxPrices/Products/Zanussi/916098963": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -14050,8 +14050,8 @@
    "state": "ok"
   },
   "https://united-electronics.gr": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -14390,12 +14390,12 @@
    "state": "http_error"
   },
   "https://www.bsh.group/Spare_part_prices": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.bsh.gro",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
@@ -14890,8 +14890,8 @@
    "state": "not_found"
   },
   "https://www.g3concepts.fr/": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -14920,8 +14920,8 @@
    "state": "ok"
   },
   "https://www.garantiierts.ro/": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": null,
    "error": null,
@@ -15000,8 +15000,8 @@
    "state": "blocked"
   },
   "https://www.haier-europe.com": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": null,
    "error": null,
@@ -15070,8 +15070,8 @@
    "state": "ok"
   },
   "https://www.homieathome.nl/": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -15440,8 +15440,8 @@
    "state": "ok"
   },
   "https://www.linarie.fr": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "prices",
    "error": null,
@@ -15450,8 +15450,8 @@
    "state": "ok"
   },
   "https://www.lord.eu": {
-   "checked_at": "2026-12-15",
-   "checked_ts": 1797301097,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -15540,8 +15540,8 @@
    "state": "ok"
   },
   "https://www.midea.com/uk": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -15690,8 +15690,8 @@
    "state": "ok"
   },
   "https://www.onlinemarkaboltok.hu": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "no_prices",
    "error": null,
@@ -16010,22 +16010,22 @@
    "state": "ok"
   },
   "https://www.serviceitwash.it/download/esplosi/SD.pdf": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
   "https://www.serviceitwash.it/download/esplosi/SDI.pdf": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": null,
    "content": null,
    "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "final_url": null,
    "state": "unreachable"
   },
@@ -16180,8 +16180,8 @@
    "state": "ok"
   },
   "https://www.technopolis.bg/bg/": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 403,
    "content": null,
    "error": null,
@@ -16270,8 +16270,8 @@
    "state": "ok"
   },
   "https://www.united-electronics.gr": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": null,
    "error": null,
@@ -16320,8 +16320,8 @@
    "state": "not_found"
   },
   "https://www.verkkokauppa.com/fi/product/978035": {
-   "checked_at": "2026-12-16",
-   "checked_ts": 1797388301,
+   "checked_at": "2026-12-28",
+   "checked_ts": 1798477208,
    "code": 200,
    "content": "prices",
    "error": null,
@@ -16460,5 +16460,5 @@
    "state": "blocked"
   }
  },
- "updated_at": "2026-12-22T14:26:02Z"
+ "updated_at": "2026-12-28T17:00:08Z"
 }
