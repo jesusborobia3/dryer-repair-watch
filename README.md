@@ -54,7 +54,7 @@ python3 -m drw.fetch          # writes data/snapshot.json (about 2 minutes)
 python3 -m drw.checklinks     # follows every distinct URL, resumable cache in data/linkcheck.json (slow;
                               # --budget-minutes 40 stops in time and the next run goes on from the cache)
 python3 -m drw.history        # one summary per ISO week in data/history/ (re-runs in the same week overwrite it)
-python3 -m drw.build          # static site in site/ (ranking, one page per brand, method, data/brands.json)
+python3 -m drw.build          # static site in site/ (ranking, one page per brand, method, data/brands.json and data/brands.csv)
 python3 -m unittest           # tests, no network
 ```
 

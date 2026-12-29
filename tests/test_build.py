@@ -1,3 +1,4 @@
+import csv
 import json
 import os
 import tempfile
@@ -68,6 +69,33 @@ class Build(unittest.TestCase):
             self.assertIn("tumbledryers20232534", brand)
             self.assertIn("shows prices", brand)
             self.assertNotIn("someone@", json.dumps(data) + brand)
+
+    def test_csv_matches_brand_rows_with_and_without_link_checks(self):
+        recs = normalize([hit(1), hit(2, supplierOrTrademark='Müller, "Dry"')])
+        for checked in (False, True):
+            with self.subTest(checked=checked), tempfile.TemporaryDirectory() as d:
+                snap = os.path.join(d, "snap.json")
+                with open(snap, "w", encoding="utf-8") as f:
+                    json.dump({"fetched_at": "2026-11-29", "source": "EPREL", "records": recs}, f)
+                cache = os.path.join(d, "checks.json")
+                if checked:
+                    with open(cache, "w") as f:
+                        json.dump({"checked": {"https://acme.eu/prices/1": ok("https://acme.eu/prices/1", "prices")}}, f)
+                out = os.path.join(d, "site")
+                build(snap, out, cache)
+                for page in ("index.html", "about.html"):
+                    with open(os.path.join(out, page), encoding="utf-8") as f:
+                        self.assertIn('href="data/brands.csv"', f.read())
+                with open(os.path.join(out, "data", "brands.json"), encoding="utf-8") as f:
+                    brands = json.load(f)["brands"]
+                with open(os.path.join(out, "data", "brands.csv"), encoding="utf-8", newline="") as f:
+                    reader = csv.DictReader(f)
+                    self.assertEqual(reader.fieldnames, list(brands[0]))
+                    rows = list(reader)
+                self.assertEqual(len(rows), 2)
+                for row, brand in zip(rows, brands):
+                    for key, value in brand.items():
+                        self.assertEqual(row[key] if isinstance(value, str) else json.loads(row[key]), value)
 
     def test_without_checks(self):
         recs = normalize([hit(1)])

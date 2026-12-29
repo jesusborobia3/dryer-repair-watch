@@ -5,6 +5,7 @@
 Sin dependencias. El contenido va en HTML (se lee sin JavaScript); sort.js solo
 añade la ordenación de tablas.
 """
+import csv
 import json
 import os
 import shutil
@@ -52,7 +53,7 @@ def page(title, body, root=""):
 <link rel="stylesheet" href="{root}style.css">
 </head><body>
 <header><a class="home" href="{root}index.html">DryerRepairWatch</a>
-<nav><a href="{root}index.html">Ranking</a> <a href="{root}about.html">Method</a> <a href="{root}data/brands.json">JSON</a></nav></header>
+<nav><a href="{root}index.html">Ranking</a> <a href="{root}about.html">Method</a> <a href="{root}data/brands.json">JSON</a> <a href="{root}data/brands.csv" download>CSV</a></nav></header>
 <main>
 {body}
 </main>
@@ -269,6 +270,14 @@ def build(snapshot_path, out_dir, checks_path=None, history_dir=None):
                         for h in history]}
     with open(os.path.join(out_dir, "data", "brands.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(out_dir, "data", "brands.csv"), "w", encoding="utf-8", newline="") as f:
+        if brands:
+            writer = csv.DictWriter(f, fieldnames=list(brands[0]))
+            writer.writeheader()
+            for brand in brands:
+                # Keep nested breakdowns in one cell and preserve JSON booleans and nulls.
+                writer.writerow({key: value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
+                                 for key, value in brand.items()})
     for name in ("style.css", "sort.js"):
         shutil.copy(os.path.join(STATIC, name), out_dir)
     return len(by_brand)
