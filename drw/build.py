@@ -59,6 +59,7 @@ def page(title, body, root=""):
 </main>
 <footer>Data: <a href="https://eprel.ec.europa.eu/">EPREL</a>, © European Union. This site only reports what manufacturers declared and where their links lead; it does not say that anyone breaks the law. Code: MIT.</footer>
 <script src="{root}sort.js"></script>
+<script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
 """
 
